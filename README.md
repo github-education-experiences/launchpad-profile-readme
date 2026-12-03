@@ -97,7 +97,7 @@ GitHub will display your profile README on your profile page if all of the follo
 9. The generated README file is pre-populated with a template to give you some inspiration for your profile README.
 <img width="659" alt="Screen Shot 2023-03-13 at 3 28 49 PM" src="https://user-images.githubusercontent.com/107881423/224813159-539f5b7d-ce1b-448e-bf92-f0c6d40f710f.png">
 
-To add a photo, simply drag the file from your computer into the text edit box and it will be uploaded in that section. For a summary of all the available emojis and their codes, see "Emoji cheat sheet."
+To add a photo, simply drag the file from your computer into the text edit box and it will be uploaded in that section. For a summary of all the available emojis and their codes, see "[Emoji cheat sheet](https://github.com/ikatyang/emoji-cheat-sheet)".
 
 10. When you've made your customizations and want to save your work, select Commit Changes.
 <img width="353" alt="Screen Shot 2023-03-13 at 3 38 58 PM" src="https://user-images.githubusercontent.com/107881423/224814477-ccef9444-5e98-4aac-8f78-8960b678abf5.png">
